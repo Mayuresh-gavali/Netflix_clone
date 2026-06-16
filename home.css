@@ -1,0 +1,43 @@
+/* Full page styling */
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+}
+
+/* Navbar links */
+.nav-link-custom {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-link-custom:hover {
+    color: red;
+}
+
+/* Row spacing fix */
+.row {
+    margin-top: 10px;
+}
+
+/* Movie image container spacing */
+.col-md-3 {
+    padding: 10px;
+}
+
+/* Movie images proper sizing */
+.movie-img {
+    width: 100%;              /* full width of column */
+    height: 300px;            /* fixed height for uniform look */
+    object-fit: cover;        /* crops image nicely */
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.movie-img:hover {
+    transform: scale(1.08);
+    box-shadow: 0px 4px 15px rgba(255, 0, 0, 0.5);
+}

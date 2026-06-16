@@ -1,0 +1,86 @@
+/* setting full background */
+body {
+margin: 0;
+padding: 0;
+background-color: black;
+background-image: url("https://images.unsplash.com/photo-1524985069026-dd778a71c7b4");
+background-size: cover; /* image full screen la fit hote */
+background-position: center; /* image center madhe rahte */
+height: 100vh;
+color: white;
+font-family: Arial;
+}
+
+/* background var dark layer takla jenne text disel */
+.overlay {
+background-color: black;
+opacity: 0.7;
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+}
+
+/* main content center la anla */
+.content {
+position: relative;
+z-index: 2; /* overlay varun text var yeil */
+text-align: center;
+top: 35%;
+}
+
+/* netflix title sathi */
+h1 {
+font-size: 60px;
+color: red;
+font-weight: bold;
+}
+
+/* heading spacing sathi */
+h2 {
+margin-top: 20px;
+}
+
+/* paragraph spacing */
+p {
+margin-top: 10px;
+}
+
+/* button design simple thevla */
+.btn-custom {
+background-color: red;
+color: white;
+padding: 10px 20px;
+margin-top: 20px;
+}
+
+/* signin page box center la thevla */
+.signin-box {
+width: 300px;
+margin: auto;
+margin-top: 150px;
+}
+
+/* images proper size madhe yenya sathi */
+img {
+width: 100%;
+height: auto;
+margin-top: 10px;
+}
+
+/* links normal disayla */
+a {
+text-decoration: none;
+color: white;
+}
+
+/* hover kela ki underline */
+a:hover {
+text-decoration: underline;
+}
+
+/* navbar black thevla */
+.navbar {
+background-color: black;
+}

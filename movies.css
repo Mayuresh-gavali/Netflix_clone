@@ -1,0 +1,44 @@
+/* Page styling */
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+}
+
+/* Container spacing */
+.container {
+    max-width: 1200px;
+}
+
+/* Row spacing */
+.row {
+    row-gap: 20px;
+}
+
+/* Column alignment fix */
+.col-md-3 {
+    display: flex;
+    justify-content: center;
+}
+
+/* Movie image styling */
+.movie-img {
+    width: 100%;
+    max-width: 250px;     /* controls size */
+    height: 350px;        /* fixed height */
+    object-fit: cover;    /* crops nicely */
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.movie-img:hover {
+    transform: scale(1.07);
+    box-shadow: 0 5px 20px rgba(255, 0, 0, 0.6);
+}
+
+.btn-danger {
+    border-radius: 20px;
+    padding: 8px 20px;
+    font-weight: bold;
+}
